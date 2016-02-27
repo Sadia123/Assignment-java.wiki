@@ -1,4 +1,4 @@
-# Q#1: What is class in java?
+# # Q#1: What is class in java?
     
 A class, in the content of java , are templates that are used to create objects, and to define data types and methods.    Core properties include the data types and methods that may be used by the objects. All class objects should have the basic class properties. Classes are categories, and objects are items within each category. parts of a classes
 
@@ -18,7 +18,7 @@ there are lot of difference between local and class variables in java.class vari
 
 A local variable is typically used in a method, and has only local scope. class variables are shared among all instances of a class.
 
- #  Q#3: What is constructor in java?
+ # Q#3: What is constructor in java?
  
 constructor in java is a special type of method that is used to initialize the objects.
 java constructor is invoked at the time of object creation.At constructor the values i.e provides data for the objects that why it is known as constructor.
